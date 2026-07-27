@@ -109,7 +109,7 @@ export default function ParkingMap({
       >
         <TileLayer
           attribution="&copy; OpenStreetMap contributors"
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_3qb8_1_4f1dab23aa6f326380721584"
         />
 
         <Marker position={center} icon={orangeIcon}>
